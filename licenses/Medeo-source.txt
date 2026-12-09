@@ -1,0 +1,5 @@
+Medeo Sans version 1.100 (1.1.0)
+Original unmodified variable TTF: https://plecido.com/font/fonts/MedeoSans-Variable.ttf
+Source: https://github.com/DNFDEVS/medeo-font
+SHA-256: 44818dcea11c2ca9216cda7728eb981a6afde84f0cb8d8d0e1dc5fa5f481634d
+Retrieved 2026-12-01; OFL 1.1 license and copyright notices in Medeo-OFL.txt.

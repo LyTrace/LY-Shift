@@ -1,0 +1,9 @@
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.p12
+*.pass
+*.bin
+*.log
+.DS_Store
