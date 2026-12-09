@@ -12,16 +12,6 @@
 
 Снимки сборки 58 на эмуляторе Android 14. Рабочий график и суммы демонстрационные.
 
-**Светлая тема**
-
-<p>
-  <img src="screenshots/01-calendar-light.png" width="31%" alt="Календарь смен · светлая тема">
-  <img src="screenshots/02-earnings-overview-light.png" width="31%" alt="Обзор заработка · светлая тема">
-  <img src="screenshots/03-earnings-statistics-light.png" width="31%" alt="Статистика заработка · светлая тема">
-</p>
-
-**Тёмная тема**
-
 <p>
   <img src="screenshots/01-calendar-dark.png" width="31%" alt="Календарь смен · тёмная тема">
   <img src="screenshots/02-earnings-overview-dark.png" width="31%" alt="Обзор заработка · тёмная тема">
