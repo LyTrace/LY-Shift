@@ -2,7 +2,9 @@
 
 **Календарь смен, учёт рабочего времени, заработка и выплат для Android.**
 
-[**Скачать LY Shift 1.0.0 (58) — APK**](https://github.com/LyTrace/LY-Shift/releases/download/v1.0.0-beta.58/LY-Shift-1.0.0.apk) · [Все версии](https://github.com/LyTrace/LY-Shift/releases)
+[![Скачать APK](https://img.shields.io/badge/Скачать_APK-BETA_58-2D6A4F?style=for-the-badge)](https://github.com/LyTrace/LY-Shift/releases/download/v1.0.0-beta.58/LY-Shift-1.0.0.apk)
+
+[Все выпуски](https://github.com/LyTrace/LY-Shift/releases) · [Как установить](INSTALL.md) · [Что нового](CHANGELOG.md)
 
 Открытое тестирование · Android 8.0 и новее · русский язык · бесплатно, без рекламы и регистрации.
 
